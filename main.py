@@ -19,3 +19,27 @@ print("\n1. Addition\n2. Subtraction\n3. Multiplication\n4. Division")
 
 # User input
 user_choice = int(input("Operation: "))
+
+#If block
+if user_choice == 1:
+  a = float(input("a: "))
+  b = float(input("b: "))
+  print(f"{a} + {b} = {add(a,b)}")
+
+elif user_choice == 2:
+  a = float(input("a: "))
+  b = float(input("a: "))
+  print(f"{a} - {b} = {subtract(a,b)}")
+
+elif user_choice == 3:
+  a = float(input("a: "))
+  b = float(input("b: "))
+  print(f"{a} × {b} = {multiply(a, b)}")
+
+elif user_choice == 4:
+  a = float(input("a: "))
+  b = float(input("b: "))
+  if b == 0:
+    print("Cannot divide with 0. Please input greater than 0.")
+  else:
+    print(f"{a} ÷ {b} = {divide(a, b)}")

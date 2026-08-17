@@ -42,4 +42,4 @@ elif user_choice == 4:
   if b == 0:
     print("Cannot divide with 0. Please input greater than 0.")
   else:
-    print(f"{a} ÷ {b} = {divide(a, b)}")
+    print(f"{a} ÷ {b} = {division(a, b)}")

@@ -1,7 +1,4 @@
 print("\n\n--------Calculator--------")
-print("\nOptions:")
-
-print("1. Addition\n2. Subtraction\n3. Multiplication\n4. Division\n5. Quit")
 # Functions
 def add(a,b):
     return a + b
@@ -26,7 +23,9 @@ def divide(a, b):
 
 user_choice = None
 while user_choice != "5":
-  user_choice = str(input("Choose: ")).lower()
+  print("\nOptions:")
+  print("1. Addition\n2. Subtraction\n3. Multiplication\n4. Division\n5. Quit")
+  user_choice = str(input("\nChoose: \n")).lower()
   if user_choice not in ("1", "2", "3", "4", "5", "addition", "subtraction", "division", "quit"):
     print("Please choose a valid option.")
     continue
@@ -37,6 +36,8 @@ while user_choice != "5":
       print(add(a, b))
     except ValueError:
       print("Please enter a valid number.")
+      a = float(input("Number: "))
+      b = float(input("Number: "))
       continue
   elif user_choice in ("2", "subtraction"):
     try:
@@ -63,7 +64,7 @@ while user_choice != "5":
     except ZeroDivisionError:
       print("Cannot divide with 0.")
   elif user_choice in ("5", "quit"):
-      print("Thank you!\nGood Bye!")
+      print("\nThank you!\nGood Bye!")
       break
   else:
       print("Please choose a valid option.")

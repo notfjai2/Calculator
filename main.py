@@ -37,7 +37,7 @@ while user_choice != "5":
       add(a, b)
     except ValueError:
       print("Please enter a valid number.")
-        continue
+      continue
   elif user_choice in ("2", "subtraction"):
     try:
         a = float(input("Number: "))

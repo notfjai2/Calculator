@@ -53,5 +53,6 @@ while user_choice != "5":
       print("Thank you!\nGood Bye!")
       break
     else:
-      continue "Please choose a valid option."
+      continue 
+      print("Please choose a valid option.")
     

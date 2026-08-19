@@ -34,7 +34,7 @@ while user_choice != "5":
     try:
       a = float(input("Number: "))
       b = float(input("Number: "))
-      add(a, b)
+      print(add(a, b))
     except ValueError:
       print("Please enter a valid number.")
       continue
@@ -42,7 +42,7 @@ while user_choice != "5":
     try:
         a = float(input("Number: "))
         b = float(input("Number: "))
-        subtract(a, b)
+        print(subtract(a, b))
     except valueError:
         print("Please enter a valid number.")
         continue
@@ -50,14 +50,14 @@ while user_choice != "5":
     try:
       a = float(input("Number: "))
       b = float(input("Number: "))
-      multiplication(a, b)
+      print(multiplication(a, b))
     except ValueError:
       print("Please enter a valid number.")
   elif user_choice in ("4", "division"):
     try:
       a = float(input("Number: "))
       b = float(input("Number: "))
-      divide(a, b)
+      print(divide(a, b))
     except ValueError:
       print("Please enter a valid number.")
     except ZeroDivisionError:

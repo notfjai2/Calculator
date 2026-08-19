@@ -26,7 +26,7 @@ while user_choice not in ("5", "quit"):
   print("\nOptions:")
   print("1. Addition\n2. Subtraction\n3. Multiplication\n4. Division\n5. Quit")
   user_choice = str(input("\nChoose: \n")).lower()
-  if user_choice not in ("1", "2", "3", "4", "5", "addition", "subtraction", "division", "quit"):
+  if user_choice not in ("1", "2", "3", "4", "5", "addition", "subtraction", "multiplication", "division", "quit"):
     print("Please choose a valid option.")
     continue
   if user_choice in ("1", "addition"):

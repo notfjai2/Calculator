@@ -46,6 +46,9 @@ while user_choice not in ("5", "quit"):
         b = float(input("Number: "))
         print(subtract())
     except ValueError:
+        a = float(input("Number: "))
+        b = float(input("Number: "))
+        print(subtract())
         print("Please enter a valid number.")
         continue
   elif user_choice in ("3", "multiplication"):
@@ -54,6 +57,9 @@ while user_choice not in ("5", "quit"):
       b = float(input("Number: "))
       print(multiplication())
     except ValueError:
+      a = float(input("Number: "))
+      b = float(input("Number: "))
+      print(multiplication())
       print("Please enter a valid number.")
   elif user_choice in ("4", "division"):
     try:
@@ -61,12 +67,15 @@ while user_choice not in ("5", "quit"):
       b = float(input("Number: "))
       print(divide())
     except ValueError:
+      a = float(input("Number: "))
+      b = float(input("Number: "))
+      print(divide())
       print("Please enter a valid number.")
     except ZeroDivisionError:
+      a = float(input("Number: "))
+      b = float(input("Number: "))
+      print(divide())
       print("Cannot divide with 0.")
   elif user_choice in ("5", "quit"):
       print("\nThank you!\nGood Bye!")
       break
-  else:
-      print("Please choose a valid option.")
-      continue     

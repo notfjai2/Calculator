@@ -38,6 +38,7 @@ while user_choice != "5":
       print("Please enter a valid number.")
       a = float(input("Number: "))
       b = float(input("Number: "))
+      print(add(a, b))
       continue
   elif user_choice in ("2", "subtraction"):
     try:

@@ -22,7 +22,7 @@ def divide(a, b):
     print("Cannot divide with 0.")
 
 user_choice = None
-while user_choice != "5":
+while user_choice not in ("5", "quit"):
   print("\nOptions:")
   print("1. Addition\n2. Subtraction\n3. Multiplication\n4. Division\n5. Quit")
   user_choice = str(input("\nChoose: \n")).lower()
@@ -45,7 +45,7 @@ while user_choice != "5":
         a = float(input("Number: "))
         b = float(input("Number: "))
         print(subtract(a, b))
-    except valueError:
+    except ValueError:
         print("Please enter a valid number.")
         continue
   elif user_choice in ("3", "multiplication"):

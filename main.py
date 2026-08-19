@@ -41,7 +41,9 @@ while user_choice != "5":
   if user_choice != ("1", "2", "3", "4", "5", "addition", "subtraction", "division", "quit"):
     print("Please choose a valid option.")
     continue
-    if user_choice in ("1", "addition"):
+    if user_choice in ("1", "addition"):  
+      a = float(input("Number: "))
+      b = float(input("Number: "))
       add(a, b)
     elif user_choice in ("2", "subtraction"):
       subtract(a, b)

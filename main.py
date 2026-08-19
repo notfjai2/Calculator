@@ -30,6 +30,4 @@ user_choice = None
 while user_choice != "5":
   user_choice = str(input("Choose from the options above."))
   if user_choice.lower() in ("1", "2", "3", "4", "5", "addition", "subtraction", "division", "quit"):
-    continue
-  else:
-    print("Choose a valid options from above.")
+    print("\nChoose: ")

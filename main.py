@@ -1,22 +1,22 @@
 print("\n\n--------Calculator--------")
 # Functions
-def add(a,b):
+def add():
     return a + b
-def subtract(a, b):
+def subtract():
     return a - b
-def multiplication(a, b):
+def multiplication():
   try:
     a = float(input("Number: "))
     b = float(input("Number: "))
     return a * b
-  except valueError:
+  except ValueError:
     print("Please enter a valid number.")
-def divide(a, b):
+def divide():
   try:
     a = float(input("Number: "))
     b = float(input("Number: "))
     return a / b
-  except valueError:
+  except ValueError:
     print("Please enter a valid number.")
   except ZeroDivisionError:
     print("Cannot divide with 0.")
@@ -33,18 +33,18 @@ while user_choice not in ("5", "quit"):
     try:
       a = float(input("Number: "))
       b = float(input("Number: "))
-      print(add(a, b))
+      print(add())
     except ValueError:
       print("Please enter a valid number.")
       a = float(input("Number: "))
       b = float(input("Number: "))
-      print(add(a, b))
+      print(add())
       continue
   elif user_choice in ("2", "subtraction"):
     try:
         a = float(input("Number: "))
         b = float(input("Number: "))
-        print(subtract(a, b))
+        print(subtract())
     except ValueError:
         print("Please enter a valid number.")
         continue
@@ -52,14 +52,14 @@ while user_choice not in ("5", "quit"):
     try:
       a = float(input("Number: "))
       b = float(input("Number: "))
-      print(multiplication(a, b))
+      print(multiplication())
     except ValueError:
       print("Please enter a valid number.")
   elif user_choice in ("4", "division"):
     try:
       a = float(input("Number: "))
       b = float(input("Number: "))
-      print(divide(a, b))
+      print(divide())
     except ValueError:
       print("Please enter a valid number.")
     except ZeroDivisionError:
